@@ -15,3 +15,5 @@ SELECT COUNT(*) AS practice_rows FROM scores WHERE sid=1 AND cid=102;
 -- Task cross-check. Run only after reconnecting to the student's library_lab.
 -- The book IDs, titles, ISBNs, prices and stock depend on the student's data.
 -- SELECT book_id,title,isbn,price,stock FROM books ORDER BY book_id;
+
+-- Make some modifications to observe the code updates.
